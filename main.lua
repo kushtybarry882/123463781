@@ -14,4 +14,4 @@
 ⣿⣳⣿⣳⢿⣻⣽⣶⣄⡀⠀⠀⠈⠻⡿⠋⠀⠀⢀⣠⣴⣟⣯⡿⣞⣷⢿⣻
 ⣿⣳⣯⣟⡿⣽⣳⣟⣾⣟⣷⡶⣦⣤⣤⣴⡶⣾⣻⣽⡾⣯⣷⢿⣻⣽⣻⢿
 ]]
-loadstring(game:HttpGet("https://wandering-breeze-2b57.kaydenddos.workers.dev/l/2a64b779ec0f59cc"))()
+loadstring(game:HttpGet("https://astral-keys.vercel.app/scripts/loader.lua"))()
